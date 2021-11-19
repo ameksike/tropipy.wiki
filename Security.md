@@ -7,6 +7,9 @@ TppSdk = TropiPy.sdk({
 		'scope': 'ALLOW_GET_PROFILE_DATA ALLOW_GET_BALANCE ALLOW_EXTERNAL_CHARGE'
 	}
 })
+```
+
+```python
 result = TppSdk.get("Security").login()
 ```
 
